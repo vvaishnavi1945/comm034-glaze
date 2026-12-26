@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 420" role="img" aria-label="Illustrated blue and white ceramic jug with painted leaves and a loop handle">
+<defs>
+ <linearGradient id="clay"><stop stop-color="#adbfe4"/><stop offset=".26" stop-color="#fffef7"/><stop offset=".65" stop-color="#fcfff9"/><stop offset="1" stop-color="#b0c4eb"/></linearGradient>
+ <path id="shape" d="M130 74 Q172 82 190 86 Q214 91 288 76 Q277 135 312 174 Q375 245 303 339 L290 367 Q218 389 147 367 L132 338 Q78 249 133 181 Q166 140 165 112Z"/>
+ <clipPath id="inside"><use href="#shape"/></clipPath>
+ <g id="twig" fill="#244adb"><path d="M0 58 Q38 13 12 -50 Q47 14 0 58Z"/><path d="M20 0 Q-7 -10 -12 -37 Q21 -30 20 0M22 11Q22 -23 47 -27Q44 -2 22 11M14 29Q-15 25 -20 1Q8 3 14 29M13 35Q27 9 50 16Q32 40 13 35M19 -17Q4 -37 17 -58Q32 -42 19 -17"/></g>
+ <pattern id="speck" width="37" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="6" r=".7" fill="#10194c" opacity=".3"/><circle cx="20" cy="15" r=".9" fill="#fff" opacity=".44"/></pattern>
+</defs>
+<ellipse cx="237" cy="379" rx="125" ry="10" fill="#15227c" opacity=".27"/>
+<path d="M279 126 C416 44 445 207 325 267" fill="none" stroke="#1d339d" stroke-width="32"/>
+<path d="M283 120 C415 41 429 197 324 262" fill="none" stroke="url(#clay)" stroke-width="19"/>
+<use href="#shape" fill="url(#clay)" stroke="#2645af" stroke-width="2"/>
+<g clip-path="url(#inside)">
+<g stroke="#193ecb" fill="none"><path d="M116 92Q198 126 311 98M119 150Q195 195 336 148M112 322Q221 367 331 321" stroke-width="10"/>
+<path d="M105 112Q228 153 312 110M117 141Q200 179 335 135M95 169Q224 218 351 163M106 306Q218 351 342 304M115 337Q218 380 320 336" stroke-width="3"/></g>
+<use href="#twig" transform="translate(130 242) rotate(13)"/><use href="#twig" transform="translate(207 256) rotate(18)"/><use href="#twig" transform="translate(289 249) rotate(22)"/>
+<path d="M113 352 Q200 387 321 350V402H120" fill="#233eb5"/>
+<use href="#shape" fill="url(#speck)"/>
+</g>
+<path d="M128 73Q151 80 188 67Q245 52 291 74Q279 101 183 91Z" fill="#1430a7" stroke="#f5fde7" stroke-width="5"/>
+<path d="M88 89l-23 -14M96 61l-7 -24M80 118l-28 4" stroke="#183cba" stroke-width="4" stroke-linecap="round"/>
+</svg>

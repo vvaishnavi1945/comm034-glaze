@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glaze — {{ 'Collection' if collection else 'Museum label studio' }}</title>
+<link rel="stylesheet" href="/static/gallery.css">
+<script defer src="/static/editor.js"></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/"><span class="stamp" aria-hidden="true">✳</span>Glaze</a>
+<nav><a href="/" {% if not collection %}aria-current="page"{% endif %}>Label studio</a><a href="/collection" {% if collection %}aria-current="page"{% endif %}>Collection</a></nav></div></header>
+<main class="wrap">
+{% if not collection %}
+<section class="desk" id="desk">
+<figure><img src="/static/jug.svg" alt="Blue and white jug decorated with leaves"><figcaption>Study no. 1 <i>Slip-painted jug</i></figcaption></figure>
+<form id="editor">
+<h1>Read the labels.</h1>
+<p>Compare the words and rhythms visitors meet in a gallery.</p>
+<div class="upload"><label for="files">Choose text files</label><input type="file" multiple id="files" accept=".txt,text/plain"><span>or</span><button id="load" type="button" class="link">Try the ceramics set</button></div>
+<div id="tray">Up to six UTF-8 text files, 512 KiB each.</div>
+<fieldset><legend>What would you like to compare?</legend>
+<label><input type="checkbox" name="show" value="words" checked>Word use</label>
+<label><input type="checkbox" name="show" value="openings" checked>Openings</label>
+<label><input type="checkbox" name="show" value="lengths" checked>Lengths</label></fieldset>
+<button id="go" class="primary">Compare labels</button>
+<small>Use fictional text only. Words may appear in the public collection.</small>
+</form></section>
+<div id="notice" role="status"></div>
+<section id="review" hidden tabindex="-1"><div class="heading"><h2>Side by side</h2><a href="#desk">Change selection</a></div>
+<p id="explanation"></p><div id="matrix"></div><div id="inspect"></div></section>
+{% else %}
+<section id="collection">
+<div class="heading"><h1>The collection</h1><div><button class="link" id="reload">Refresh</button> <button class="primary" id="publish">Publish new labels</button></div></div>
+<p>A label enters this view once, even if someone changes its filename.</p>
+<div id="notice" role="status"></div><div id="totals"></div>
+<div class="split"><section><h2>Publication history</h2><div id="log"></div></section>
+<section><h2>Sentence lengths</h2><div id="bins"></div></section></div>
+<div class="split"><section><h2>Common openings</h2><div id="leads"></div></section>
+<section><h2>Recurring words</h2><div id="terms"></div></section></div>
+<p>Uses count appearances. Coverage counts distinct labels in the saved rankings.</p>
+</section>
+{% endif %}
+</main>
+<footer class="wrap">Glaze &nbsp; / &nbsp; A study in museum writing</footer>
+</body></html>
