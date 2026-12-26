@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local/
+*.db
+*.db-*
+*.tfstate*
+*.tfplan
+*.tfvars
+.terraform/
+.azure/
+.env*
+local.settings.json
+*.zip
+*.log
+*.pem
+*.key
